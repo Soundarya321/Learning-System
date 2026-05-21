@@ -1,0 +1,166 @@
+Proxima Skills Training & Consulting Services Pvt. Ltd.
+Email: hr@proximaskills.com | Phone: +91-9900363079 | Website: www.proximaskills.com
+Junior Backend Developer – Assignment + Technical
+Discussion (Second Round)
+Dear Candidate,
+Congratulations on being selected for the second stage of our recruitment process.
+In this round, you will:
+1. 	Develop a complete LMS Application (Backend + Frontend)
+2. 	Present and explain your project in a live technical discussion
+Deployment is optional but recommended.
+You must run both Frontend and Backend locally (localhost) and ensure the application works without
+errors during the demonstration.
+If you also deploy your project online, it will be considered an additional advantage during evaluation.
+Overview
+You are required to develop a complete LMS (Learning Management System) application based on the
+requirements listed below.
+Project
+You are required to build a complete LMS (Learning Management System) platform that allows:
+ 	Students to enroll in courses and access learning content
+ 	Instructors to create and manage courses
+ 	Admins to manage users, courses, and platform activity
+The system should demonstrate strong backend development skills, API integration, authentication
+handling, database design, and frontend functionality.
+LMS Core Modules
+Authentication
+ 	User Registration & Login
+ 	JWT Authentication
+ 	Role-based access (Admin / Instructor / Student)
+Course Management
+ 	Create, update, delete courses
+ 	View all courses
+ 	Course details page
+Student Features
+ 	Enroll in courses
+ 	View enrolled courses
+ 	Track learning progress
+Instructor Features
+ 	Add lessons/videos/notes
+ 	Manage course content
+ 	Create quizzes or assignments
+
+-- 1 of 4 --
+
+Proxima Skills Training & Consulting Services Pvt. Ltd.
+Email: hr@proximaskills.com | Phone: +91-9900363079 | Website: www.proximaskills.com
+Admin Features
+ 	Manage users
+ 	Manage courses
+ 	View platform statistics
+Additional Functionalities
+ 	Search & Filter courses
+ 	File uploads (PDFs, images, videos)
+ 	Responsive UI
+ 	Proper validation and error handling
+Technical Requirements
+Backend Requirements
+Mandatory Technologies
+ 	Backend Framework: Node.js + Express.js
+ 	Database: MongoDB
+ 	Authentication: JWT
+ 	ORM/ODM: Mongoose
+Required Features
+ 	REST API Architecture
+ 	CRUD operations for all modules
+ 	Input validation
+ 	Error handling middleware
+ 	Secure password storage using bcrypt
+ 	Role-based authorization
+ 	API documentation using Swagger/Postman
+Frontend Requirements
+Mandatory Technologies
+ 	React.js
+ 	React Router
+ 	Axios
+ 	Tailwind CSS / Bootstrap / Material UI
+Required Pages
+ 	Login Page
+ 	Register Page
+ 	Dashboard
+ 	Course Listing Page
+ 	Course Detail Page
+ 	Student Profile
+ 	Instructor Dashboard
+ 	Admin Dashboard
+Frontend Functionalities
+ 	API integration
+ 	Protected routes
+ 	State management
+
+-- 2 of 4 --
+
+Proxima Skills Training & Consulting Services Pvt. Ltd.
+Email: hr@proximaskills.com | Phone: +91-9900363079 | Website: www.proximaskills.com
+ 	Responsive UI
+ 	Form validation
+ 	Loading states
+ 	Toast notifications
+Submission Steps
+1. 	Build the application and run it on localhost during the demonstration.
+2. 	Upload the complete source code to GitHub.
+3. 	Submit the GitHub repository link to the email that you received this assessment.
+4. 	Submit the assignment within 3 days from the date of receiving it.
+Additional Improvements (Optional but Highly Recommended)
+These improvements will increase your chances of getting selected:
+ 	Search & Filter functionality
+ 	User Roles (Admin / Instructor / Student)
+ 	Activity Logs (Who changed what)
+ 	Email or SMS Notifications (Mock implementation supported)
+ 	Better UI/UX Improvements
+ 	Analytics Dashboard
+ 	Real-time Features
+ 	Deployment
+Adding extra features will demonstrate your initiative, technical depth, and creativity.
+AI Usage Policy
+Candidates are allowed to use AI tools such as ChatGPT, GitHub Copilot, Claude, Gemini, or similar
+tools while building the project.
+However, candidates should clearly understand and be able to explain:
+ 	The code they implemented
+ 	Project architecture and workflow
+ 	Authentication and database design
+ 	APIs and integrations used
+ 	Any third-party libraries or AI-generated solutions
+The technical discussion will mainly focus on your understanding, implementation approach, and
+problem-solving abilities.
+Creative Freedom
+Candidates have full freedom to design the UI/UX, database structure, APIs, workflows, and additional
+functionalities in their own way.
+You are encouraged to:
+ 	Add unique features
+ 	Improve user experience
+ 	Optimize project architecture
+ 	Use better design patterns
+ 	Introduce innovative ideas
+Creative problem-solving and thoughtful improvements will positively influence the review process.
+
+-- 3 of 4 --
+
+Proxima Skills Training & Consulting Services Pvt. Ltd.
+Email: hr@proximaskills.com | Phone: +91-9900363079 | Website: www.proximaskills.com
+Review Criteria
+Your assignment will be evaluated based on:
+ 	Functional completeness
+ 	Backend architecture and API design
+ 	Secure authentication & access control
+ 	Database design and scalability
+ 	Code clarity and maintainability
+ 	UI/UX and responsiveness
+ 	Creativity and additional features
+ 	Deployment quality and accessibility
+ 	Ability to explain design & architecture decisions
+Important Notes
+ 	The assignment must be submitted within 3 days from the date given.
+ 	Late submissions will not be accepted.
+ 	Ensure the application runs properly before submission.
+ 	Use clean coding practices and meaningful commit messages.
+ 	Candidates may use any additional libraries, tools, or frameworks if they improve the overall
+quality of the application.
+Final Note
+We encourage you to build the project with dedication and creativity. Focus on writing clean, scalable,
+and maintainable code while demonstrating your understanding of full-stack application
+development.
+We look forward to reviewing your work and discussing your solution during the live technical
+demonstration.
+
+-- 4 of 4 --
+
